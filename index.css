@@ -1,0 +1,155 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #c75fff, #004aab);
+}
+
+.container {
+    width: min(92vw, 500px);
+    box-sizing: border-box;
+    margin: 5vh auto;
+    padding: 24px 18px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    background-color: #93d4fa;
+    border: 1px solid #004aab;
+    border-radius: 16px;
+}
+
+.text {
+    margin: 0;
+    text-align: center;
+    letter-spacing: 1px;
+    color: #4500c4;
+    line-height: 1.5;
+    text-shadow: 0 1px 1px #c75fff;
+}
+
+.carousel {
+    width: 100%;
+}
+
+.carousel-track {
+    display: flex;
+    gap: 12px;
+    height: clamp(150px, 24vh, 210px);
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+}
+
+.carousel-track::-webkit-scrollbar {
+    display: none;
+}
+
+.carousel-slide {
+    flex: 0 0 88%;
+    min-width: 0;
+    height: 100%;
+    margin: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    scroll-snap-align: center;
+}
+
+.carousel-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 58%;
+}
+
+.carousel-open {
+    display: block;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: zoom-in;
+}
+
+.carousel-open:focus-visible,
+.photo-dialog-close:focus-visible {
+    outline: 3px solid #4500c4;
+    outline-offset: 3px;
+}
+
+.carousel-hint {
+    margin: 8px 0 0;
+    color: #4500c4;
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+.photo-dialog {
+    max-width: 90vw;
+    max-height: 70vh;
+    padding: 0;
+    overflow: visible;
+    border: 0;
+    background: transparent;
+}
+
+.photo-dialog::backdrop {
+    background: rgba(15, 8, 30, 0.82);
+}
+
+.photo-dialog-content {
+    position: relative;
+    display: grid;
+    place-items: center;
+    max-width: 90vw;
+    max-height: 70vh;
+    overflow: hidden;
+    border-radius: 14px;
+}
+
+.photo-dialog-image {
+    display: block;
+    max-width: 90vw;
+    max-height: 70vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 14px;
+}
+
+.photo-dialog-message {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    margin: 0;
+    padding: 28px 12px 16px;
+    color: #fff;
+    font-size: clamp(1.4rem, 6vw, 2rem);
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+    background: linear-gradient(transparent, rgba(15, 8, 30, 0.72));
+}
+
+.photo-dialog-close {
+    position: absolute;
+    z-index: 1;
+    top: 10px;
+    right: 10px;
+    display: grid;
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    place-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 50%;
+    color: #fff;
+    font-size: 1.8rem;
+    line-height: 1;
+    background: rgba(15, 8, 30, 0.65);
+    cursor: pointer;
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <p class="text">
+            FELIZ AÑO NUEVO <br>
+            QUIERO QUE ESTE AÑO SEA ESPECIAL
+            POR QUE VAMOS A ESTAR JUNTOS <br>
+            TU Y YO <br>
+            YO Y TU <br>
+            <br>
+            <br>
+            TE AMO <br>
+        </p>
+        <section class="carousel" aria-label="Carrusel de fotos">
+            <div class="carousel-track" tabindex="0" aria-label="Desliza horizontalmente para ver las cuatro fotos">
+                
+                <figure class="carousel-slide">
+                    <button class="carousel-open" type="button">
+                        <img src="Assets/muejeje.jpg" alt="La pareja sentada junto al árbol de Navidad" loading="lazy" decoding="async">
+                    </button>
+                </figure>
+                <figure class="carousel-slide">
+                    <button class="carousel-open" type="button">
+                        <img src="Assets/teamo.jpg" alt="Selfie de la pareja" loading="lazy" decoding="async">
+                    </button>
+                </figure>
+                <figure class="carousel-slide">
+                    <button class="carousel-open" type="button">
+                        <img src="Assets/teamox2.jpg" alt="La pareja con diademas de reno" loading="lazy" decoding="async">
+                    </button>
+                </figure>
+                <figure class="carousel-slide">
+                    <button class="carousel-open" type="button">
+                        <img src="Assets/bombonxd.jpg" alt="Malvaviscos calentándose junto a una fogata" decoding="async">
+                    </button>
+                </figure>
+            </div>
+            <p class="carousel-hint">Desliza para ver las fotos</p>
+        </section>
+    </div>
+    <dialog class="photo-dialog" id="photo-dialog" aria-label="Foto ampliada">
+        <button class="photo-dialog-close" type="button" aria-label="Cerrar foto ampliada">&times;</button>
+        <div class="photo-dialog-content">
+            <img class="photo-dialog-image" alt="">
+            <p class="photo-dialog-message">Te amo</p>
+        </div>
+    </dialog>
+    <script src="index.js"></script>
+</body>
+</html>
